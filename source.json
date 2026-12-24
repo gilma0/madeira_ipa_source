@@ -16,6 +16,13 @@
       "tintColor": "7057D9",
       "versions": [
         {
+          "version": "0.3.3",
+          "date": "2026-12-24",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "size": 413401883,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.2",
           "date": "2026-12-24",
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
