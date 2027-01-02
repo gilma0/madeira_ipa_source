@@ -16,17 +16,17 @@
       "tintColor": "7057D9",
       "versions": [
         {
+          "version": "0.3.35",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+          "size": 438118744,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.31",
           "date": "2026-12-29",
           "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
           "size": 447796869,
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "untagged-d8a3fc0a15cde397ac28",
-          "date": "2027-01-02",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/untagged-d8a3fc0a15cde397ac28/Madeira-0.3.35.ipa",
-          "size": 438118744,
           "minOSVersion": "26.0"
         },
         {
